@@ -1,0 +1,174 @@
+.mi-cuenta,
+.mi-cuenta__gate {
+  min-height: calc(100vh - 78px);
+  color: #203d2c;
+  background: #fffefa;
+  text-align: left;
+}
+
+.mi-cuenta__heading {
+  display: flex;
+  min-height: 170px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 35px 9%;
+  background: #f1f4eb;
+}
+
+.mi-cuenta__heading p {
+  color: #315d3d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.mi-cuenta__heading h1 {
+  margin: 5px 0 0;
+  color: #203d2c;
+  font-size: 36px;
+  letter-spacing: -1.5px;
+}
+
+.mi-cuenta__heading a,
+.mi-cuenta__gate a {
+  color: #315d3d;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.mi-cuenta__points,
+.mi-cuenta__history {
+  width: min(820px, 82%);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.mi-cuenta__points {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.mi-cuenta__points > div {
+  display: grid;
+  min-height: 125px;
+  align-content: center;
+  padding: 18px 22px;
+  border: 1px solid #e7ece3;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(32, 61, 44, 0.05);
+}
+
+.mi-cuenta__points span {
+  color: #e48c4e;
+}
+
+.mi-cuenta__points p {
+  margin: 5px 0;
+  color: #778477;
+  font-size: 11px;
+}
+
+.mi-cuenta__points strong {
+  color: #315d3d;
+  font-size: 28px;
+}
+
+.mi-cuenta__points small {
+  color: #778477;
+  font-size: 9px;
+}
+
+.mi-cuenta__history {
+  margin-top: 28px;
+  padding-bottom: 50px;
+}
+
+.mi-cuenta__history h2 {
+  color: #203d2c;
+  font-size: 20px;
+}
+
+.mi-cuenta__history article {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf0e9;
+}
+
+.mi-cuenta__history article span {
+  min-width: 72px;
+  padding: 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 750;
+  text-align: center;
+}
+
+.mi-cuenta__history article .positive {
+  color: #397746;
+  background: #e9f4e8;
+}
+
+.mi-cuenta__history article .negative {
+  color: #9c4c3b;
+  background: #fff0ec;
+}
+
+.mi-cuenta__history article div {
+  display: grid;
+  gap: 3px;
+}
+
+.mi-cuenta__history article strong {
+  color: #506253;
+  font-size: 11px;
+}
+
+.mi-cuenta__history time,
+.mi-cuenta__history > p,
+.mi-cuenta__error {
+  color: #778477;
+  font-size: 10px;
+}
+
+.mi-cuenta__gate {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.mi-cuenta__gate span {
+  font-size: 42px;
+}
+
+@media (max-width: 540px) {
+  .mi-cuenta__heading {
+    min-height: 145px;
+    padding: 30px 7%;
+  }
+
+  .mi-cuenta__heading h1 {
+    font-size: 29px;
+  }
+
+  .mi-cuenta__heading a {
+    display: none;
+  }
+
+  .mi-cuenta__points,
+  .mi-cuenta__history {
+    width: 86%;
+  }
+
+  .mi-cuenta__points {
+    grid-template-columns: 1fr;
+  }
+}

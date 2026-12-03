@@ -1,0 +1,105 @@
+.clientes-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.clientes-state {
+  display: grid;
+  min-height: 180px;
+  place-items: center;
+  border: 1px dashed #cbd8c5;
+  border-radius: 13px;
+  color: #778477;
+  background: #fff;
+  font-size: 12px;
+}
+
+.cliente-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid #e7ece3;
+  border-radius: 13px;
+  background: #fff;
+}
+
+.cliente-card > div:first-child {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 8px;
+}
+
+.cliente-card > div:first-child > span {
+  grid-row: 1 / 4;
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 10px;
+  background: #eef3e8;
+}
+
+.cliente-card strong,
+.cliente-card small {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cliente-card strong {
+  color: #203d2c;
+  font-size: 12px;
+}
+
+.cliente-card small {
+  color: #778477;
+  font-size: 9px;
+}
+
+.cliente-card__points {
+  display: grid;
+  align-content: center;
+  text-align: right;
+}
+
+.cliente-card__points strong {
+  color: #315d3d;
+  font-size: 20px;
+}
+
+.cliente-card__points span {
+  color: #778477;
+  font-size: 9px;
+}
+
+.cliente-card__actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 7px;
+  margin-top: 4px;
+  padding-top: 9px;
+  border-top: 1px solid #edf0e9;
+}
+
+.cliente-card__actions button {
+  min-height: 30px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  color: #315d3d;
+  background: #eaf1e4;
+  cursor: pointer;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .clientes-list {
+    grid-template-columns: 1fr;
+  }
+}
