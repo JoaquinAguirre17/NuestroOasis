@@ -21,6 +21,10 @@ async function autenticar(req, res, next) {
       return res.status(401).json({ mensaje: 'La sesión ya no es válida.' })
     }
 
+    if ((payload.sessionVersion || 0) !== usuario.sessionVersion) {
+      return res.status(401).json({ mensaje: 'La sesión ya no es válida.' })
+    }
+
     req.usuario = usuario
     return next()
   } catch (error) {
@@ -37,7 +41,7 @@ function requiereAdmin(req, res, next) {
 
 function crearToken(usuario) {
   return jwt.sign(
-    { rol: usuario.rol },
+    { rol: usuario.rol, sessionVersion: usuario.sessionVersion || 0 },
     obtenerJwtSecret(),
     { subject: String(usuario._id), expiresIn: '7d' },
   )
