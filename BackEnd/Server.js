@@ -90,8 +90,8 @@ async function iniciarServidor() {
   try {
     await conectarBaseDeDatos()
 
-    servidorHttp.listen(puerto, '127.0.0.1', () => {
-      console.log(`API lista en http://127.0.0.1:${puerto}`)
+    servidorHttp.listen(puerto, '0.0.0.0', () => {
+      console.log(`API escuchando en el puerto ${puerto}`)
       console.log(`Frontend autorizado: ${origenFrontend}`)
       console.log('Puertos locales Vite: 5173 y 5174')
     })
