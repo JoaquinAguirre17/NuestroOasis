@@ -1,0 +1,109 @@
+.password-reset-page {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #f7f8f2;
+}
+
+.password-reset-card {
+  width: min(420px, 100%);
+  padding: 28px;
+  border: 1px solid #e8eee4;
+  border-radius: 16px;
+  background: #fffefa;
+  box-shadow: 0 20px 45px rgba(32, 61, 44, 0.12);
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.password-reset-card__brand {
+  margin-bottom: 5px;
+  color: #e48c4e;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.password-reset-card h1 {
+  margin: 0 0 10px;
+  color: #203d2c;
+  font-size: 25px;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+
+.password-reset-card__message {
+  margin-bottom: 20px;
+  color: #506253;
+  font-size: 13px;
+}
+
+.password-reset-form {
+  display: grid;
+  gap: 13px;
+}
+
+.password-reset-form label {
+  display: grid;
+  gap: 6px;
+  color: #506253;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.password-reset-form input {
+  min-height: 42px;
+  padding: 9px 11px;
+  border: 1px solid #dfe7dc;
+  border-radius: 8px;
+  color: #203d2c;
+  background: #fff;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+.password-reset-form input:focus {
+  border-color: #70956c;
+  outline: 2px solid rgba(112, 149, 108, 0.2);
+}
+
+.password-reset-form button {
+  min-height: 44px;
+  border: 0;
+  border-radius: 9px;
+  color: #fff;
+  background: #315d3d;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.password-reset-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.password-reset-form__error {
+  padding: 9px 10px;
+  border-radius: 8px;
+  color: #984d3b;
+  background: #fff3ef;
+  font-size: 12px;
+}
+
+.password-reset-card__link {
+  display: inline-block;
+  margin-top: 16px;
+  color: #315d3d;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.password-reset-card__link:hover {
+  text-decoration: underline;
+}

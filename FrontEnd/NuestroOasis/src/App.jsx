@@ -10,6 +10,7 @@ import Home from './Componentes/Home/Home.jsx'
 import Navbar from './Componentes/Navbar/Navbar.jsx'
 import Categoria from './Componentes/Categoria/Categoria.jsx'
 import MiCuenta from './Componentes/Auth/MiCuenta.jsx'
+import RestablecerContrasena from './Componentes/Auth/RestablecerContrasena.jsx'
 import GestionClientes from './Componentes/AdminSeccion/Componentes/GestionClientes.jsx'
 
 function Tienda() {
@@ -29,6 +30,7 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
+        <Route path="/restablecer-contrasena" element={<RestablecerContrasena />} />
         <Route path="/*" element={<Tienda />} />
         <Route path="/admin" element={<AdminSeccion />}>
           <Route index element={<ResumenAdmin />} />
